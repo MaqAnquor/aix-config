@@ -226,8 +226,7 @@
       "offers":[
         {"@type":"Offer","price":"0","priceCurrency":"USD","name":"Free"},
         {"@type":"Offer","price":"3.99","priceCurrency":"USD","name":"Pro Monthly"},
-        {"@type":"Offer","price":"24","priceCurrency":"USD","name":"Pro Annual"},
-        {"@type":"Offer","price":"59","priceCurrency":"USD","name":"Pro Lifetime"}
+        {"@type":"Offer","price":"24","priceCurrency":"USD","name":"Pro Annual"}
       ],
       "featureList":["Export AI chats to Markdown","12+ AI platforms","Selective export","Reasoning capture","100% local and private","PDF and JSON export","Word, Notion, Obsidian export (Pro)"],
       "publisher":{"@type":"Organization","name":"AI Chat Exporter","email":"support@adsit.work","url":"https://aix.adsit.work/"}
@@ -381,7 +380,7 @@
 <!-- PRICING -->
 <section class="s" id="pricing" style="background:var(--soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
   <div class="wrap">
-    <div class="head"><span class="eyebrow">Pricing</span><h2>Start free. Upgrade when you need more.</h2><p>Saving your chats as Markdown, JSON or PDF is free. Pro is coming soon: monthly, yearly, or pay once.</p></div>
+    <div class="head"><span class="eyebrow">Pricing</span><h2>Start free. Upgrade when you need more.</h2><p>Saving your chats as Markdown, JSON or PDF is free. Pro is coming soon, billed monthly or yearly.</p></div>
     <div class="pricing">
       <div class="plan">
         <div class="pname">Free</div>
@@ -403,7 +402,6 @@
         <div class="bill-toggle" role="tablist" aria-label="Billing period">
           <button class="bt" data-plan="monthly">Monthly</button>
           <button class="bt active" data-plan="annual">Annual</button>
-          <button class="bt" data-plan="lifetime">Lifetime</button>
         </div>
         <div class="price"><span id="proPrice">$24</span> <small id="proPeriod">/ year</small></div>
         <div class="note" id="proNote">≈ $2/mo · save 50% vs monthly · launching soon</div>
@@ -519,8 +517,7 @@
   var yr=document.getElementById('yr');if(yr)yr.textContent=new Date().getFullYear();
   var plans={
     monthly:{price:"$3.99",period:"/ month",note:"Billed monthly · cancel anytime · launching soon"},
-    annual:{price:"$24",period:"/ year",note:"≈ $2/mo · save 50% vs monthly · launching soon"},
-    lifetime:{price:"$59",period:"one-time",note:"Pay once, yours forever · launching soon"}
+    annual:{price:"$24",period:"/ year",note:"≈ $2/mo · save 50% vs monthly · launching soon"}
   };
   var btns=document.querySelectorAll('.bill-toggle .bt');
   for(var i=0;i<btns.length;i++){

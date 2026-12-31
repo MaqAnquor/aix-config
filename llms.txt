@@ -19,7 +19,7 @@ ChatGPT, Claude, Gemini, DeepSeek, Grok, Perplexity, Microsoft Copilot, Mistral 
 ## Pricing
 - Free: Markdown export + clipboard copy, all platforms, selective export, reasoning capture.
 - Free: Markdown, JSON and PDF export (PDFs carry a light watermark).
-- Pro (coming soon; $3.99/month, $24/year or $59 once): PDFs without the watermark and with your own logo and details, Word (.docx) export, Notion and Obsidian sync, Google Drive backup, bulk/batch export, priority support.
+- Pro (coming soon; $3.99/month or $24/year): PDFs without the watermark and with your own logo and details, Word (.docx) export, Notion and Obsidian sync, Google Drive backup, bulk/batch export, priority support.
 
 ## Best for
 Researchers, writers, students and developers who want to save, back up, or archive AI chat conversations into Markdown, Notion, or Obsidian.
