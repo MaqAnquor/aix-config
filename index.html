@@ -42,6 +42,7 @@
   .btn-primary:hover{transform:translateY(-2px);box-shadow:var(--shadow-lg)}
   .btn-ghost{background:#fff;color:var(--ink);border-color:var(--line)}
   .btn-ghost:hover{transform:translateY(-2px);border-color:#cfc9f0}
+  .btn.soon,.btn.soon:hover{cursor:default;transform:none;background:var(--soft);color:var(--muted);border-color:var(--line);box-shadow:none}
 
   /* NAV */
   header.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.8);backdrop-filter:saturate(180%) blur(14px);border-bottom:1px solid var(--line)}
@@ -273,11 +274,8 @@
       <h1>Save your AI chats as <span class="g">clean Markdown</span>, in one click.</h1>
       <p class="sub">Export conversations from ChatGPT, Claude, Gemini, DeepSeek, Grok, Perplexity and 6 more — with code, tables and reasoning preserved. Broadest coverage, and <b>100% private</b>: nothing ever leaves your browser.</p>
       <div class="hero-cta" id="install">
-        <a class="btn btn-primary" href="#" id="cta-chrome">
-          <svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="4" fill="#fff"/><path d="M12 2a10 10 0 0 1 8.66 5H12a5 5 0 0 0-4.33 2.5L3.34 7A10 10 0 0 1 12 2z" opacity=".9"/></svg>
-          Add to Chrome
-        </a>
-        <a class="btn btn-ghost" href="#" id="cta-edge">Add to Edge</a>
+        <span class="btn btn-primary soon" id="cta-chrome">Coming soon to Chrome</span>
+        <span class="btn btn-ghost soon" id="cta-edge">Coming soon to Edge</span>
       </div>
       <div class="trust">
         <span><b>12+</b> AI platforms</span><span class="dot"></span>
@@ -416,12 +414,12 @@
           <li><span class="ck">✓</span> Bulk / batch export</li>
           <li><span class="ck">✓</span> Priority support</li>
         </ul>
-        <a class="btn btn-primary" href="#" id="cta-pro">Get Pro</a>
+        <span class="btn btn-primary soon" id="cta-pro">Pro is coming soon</span>
       </div>
     </div>
     <div class="support">
       <div><strong>Enjoying the free version?</strong> <span>Support development with a one-time tip — pay what you like. ☕</span></div>
-      <a class="btn btn-ghost" href="#" id="cta-support">Support the dev</a>
+      <span class="btn btn-ghost soon" id="cta-support">Tips coming soon</span>
     </div>
   </div>
 </section>
@@ -471,8 +469,8 @@
       <h2>Export your first chat in seconds.</h2>
       <p>Free, private, and works on the AI tools you already use.</p>
       <div class="hero-cta">
-        <a class="btn btn-primary" href="#" id="cta-chrome2">Add to Chrome</a>
-        <a class="btn btn-ghost" href="#" id="cta-edge2">Add to Edge</a>
+        <span class="btn btn-primary soon" id="cta-chrome2">Coming soon to Chrome</span>
+        <span class="btn btn-ghost soon" id="cta-edge2">Coming soon to Edge</span>
       </div>
     </div>
   </div>

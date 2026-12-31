@@ -45,12 +45,12 @@
 
 <div class="doc">
   <h1>Privacy Policy</h1>
-  <p class="date">Last updated: 28 June 2026</p>
+  <p class="date">Last updated: 31 December 2026</p>
 
   <p class="lede">Your conversations never leave your browser. We don't collect, store, transmit, sell, or see any of your data. There is no account, no server, no analytics, no tracking.</p>
 
   <h2>What the extension does</h2>
-  <p>AI Chat Exporter reads the AI-chat conversation on the page you're viewing and converts it to a file (Markdown, etc.) <strong>entirely on your own device</strong>. Reading the conversation, formatting it, copying or downloading it — all of it happens locally in your browser.</p>
+  <p>AI Chat Exporter reads the AI-chat conversation on the page you're viewing and converts it to a file (Markdown, JSON or PDF) <strong>entirely on your own device</strong>. Reading the conversation, formatting it, copying or downloading it — all of it happens locally in your browser.</p>
 
   <h2>What we collect</h2>
   <p><strong>Nothing.</strong> No personal data, no conversation content, no usage analytics, no identifiers. We have no backend to send anything to.</p>
@@ -61,12 +61,12 @@
   <h2>Permissions, and why each is needed</h2>
   <ul>
     <li><strong>activeTab</strong> — to read the conversation on the tab you choose to export, only when you click the button.</li>
-    <li><strong>storage</strong> — to cache the configuration file locally (above). No conversation data is stored.</li>
+    <li><strong>storage</strong> — to cache the configuration file locally (above). When you choose "Save as PDF", the conversation is also held here briefly so the print page can show it, and is removed as soon as that page opens. It never leaves your device.</li>
     <li><strong>alarms</strong> — to refresh that configuration file periodically.</li>
-    <li><strong>downloads</strong> — to save the exported Markdown file to your Downloads folder when you click "Download .md". Used only for that file, only when you click that button.</li>
+    <li><strong>downloads</strong> — to save the exported file (Markdown or JSON) to your Downloads folder when you click a Download button. Used only for that file, only when you click that button.</li>
     <li><strong>host access</strong> to the supported AI-chat sites — to read a conversation when you click export on that site; and to <code>raw.githubusercontent.com</code> for the config file.</li>
   </ul>
-  <p>The extension only acts when <strong>you</strong> open the popup and click export. It does not run in the background on your conversations.</p>
+  <p>On the supported AI-chat sites, the extension keeps a temporary copy of the chat data the page itself loads, in that tab's memory only, so that an export is complete. That copy is gone when you close or reload the tab. A file is created only when <strong>you</strong> open the popup and choose an export.</p>
 
   <h2>Data sharing</h2>
   <p>None. We share nothing with anyone because we collect nothing.</p>
