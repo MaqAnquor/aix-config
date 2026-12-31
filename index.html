@@ -229,14 +229,14 @@
         {"@type":"Offer","price":"24","priceCurrency":"USD","name":"Pro Annual"},
         {"@type":"Offer","price":"59","priceCurrency":"USD","name":"Pro Lifetime"}
       ],
-      "featureList":["Export AI chats to Markdown","12+ AI platforms","Selective export","Reasoning capture","100% local and private","PDF, Word, Notion, Obsidian export (Pro)"],
+      "featureList":["Export AI chats to Markdown","12+ AI platforms","Selective export","Reasoning capture","100% local and private","PDF and JSON export","Word, Notion, Obsidian export (Pro)"],
       "publisher":{"@type":"Organization","name":"AI Chat Exporter","email":"support@adsit.work","url":"https://aix.adsit.work/"}
     },
     {
       "@type":"FAQPage",
       "mainEntity":[
         {"@type":"Question","name":"Which AI platforms can AI Chat Exporter export from?","acceptedAnswer":{"@type":"Answer","text":"12+ platforms: ChatGPT, Claude, Gemini, DeepSeek, Grok, Perplexity, Microsoft Copilot, Mistral (Le Chat), Qwen, z.ai/GLM, Kimi and Duck.ai."}},
-        {"@type":"Question","name":"Is AI Chat Exporter free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Markdown export and clipboard copy are free forever with no account. An optional one-time Pro upgrade adds PDF, Word, Notion, Obsidian, Google Drive backup and bulk export."}},
+        {"@type":"Question","name":"Is AI Chat Exporter free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Markdown, JSON and PDF export are free with no account. Free PDFs carry a light AI Chat Exporter watermark. An optional Pro plan, coming soon, removes the watermark, adds your own logo and details, and adds Word, Notion, Obsidian, Google Drive backup and bulk export."}},
         {"@type":"Question","name":"Is my data private with AI Chat Exporter?","acceptedAnswer":{"@type":"Answer","text":"Completely. Everything runs locally in your browser. There is no server, no account and no tracking, and zero conversation data is collected or stored."}},
         {"@type":"Question","name":"Can I export only part of a conversation?","acceptedAnswer":{"@type":"Answer","text":"Yes. Open Select messages in the popup and tick exactly the turns you want, or export the whole conversation in one click."}}
       ]
@@ -368,7 +368,7 @@
     <div class="fmts">
       <span class="fmt">Markdown <span class="tag live">Free</span></span>
       <span class="fmt">Copy to clipboard <span class="tag live">Free</span></span>
-      <span class="fmt">PDF <span class="tag soon">Pro</span></span>
+      <span class="fmt">PDF</span>
       <span class="fmt">Word (.docx) <span class="tag soon">Pro</span></span>
       <span class="fmt">Notion <span class="tag soon">Pro</span></span>
       <span class="fmt">Obsidian <span class="tag soon">Pro</span></span>
@@ -381,7 +381,7 @@
 <!-- PRICING -->
 <section class="s" id="pricing" style="background:var(--soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
   <div class="wrap">
-    <div class="head"><span class="eyebrow">Pricing</span><h2>Start free. Upgrade when you need more.</h2><p>Saving your chats to Markdown is free forever. Pro adds rich formats and power-user tools — a one-time payment, no subscription.</p></div>
+    <div class="head"><span class="eyebrow">Pricing</span><h2>Start free. Upgrade when you need more.</h2><p>Saving your chats as Markdown, JSON or PDF is free. Pro is coming soon: monthly, yearly, or pay once.</p></div>
     <div class="pricing">
       <div class="plan">
         <div class="pname">Free</div>
@@ -390,6 +390,7 @@
         <ul>
           <li><span class="ck">✓</span> All 12+ AI platforms</li>
           <li><span class="ck">✓</span> Markdown export + copy to clipboard</li>
+          <li><span class="ck">✓</span> PDF (with a light watermark) and JSON</li>
           <li><span class="ck">✓</span> Selective export — pick the turns</li>
           <li><span class="ck">✓</span> Include the model's reasoning</li>
           <li><span class="ck">✓</span> Self-correcting reliability</li>
@@ -408,7 +409,8 @@
         <div class="note" id="proNote">≈ $2/mo · save 50% vs monthly · launching soon</div>
         <ul>
           <li><span class="ck">✓</span> Everything in Free</li>
-          <li><span class="ck">✓</span> Export to PDF &amp; Word (.docx)</li>
+          <li><span class="ck">✓</span> PDFs without our watermark, with your own logo and details</li>
+          <li><span class="ck">✓</span> Export to Word (.docx)</li>
           <li><span class="ck">✓</span> Sync to Notion &amp; Obsidian</li>
           <li><span class="ck">✓</span> Back up to Google Drive</li>
           <li><span class="ck">✓</span> Bulk / batch export</li>
@@ -453,7 +455,7 @@
     <div class="faq">
       <details open><summary>What is AI Chat Exporter? <span class="pm">+</span></summary><p>A free browser extension that saves your AI chat conversations as clean, well-formatted Markdown. Open a chat, click the icon, and copy or download the whole thing — with headings, lists, tables, code blocks and even the model's reasoning preserved.</p></details>
       <details><summary>Which AI platforms are supported? <span class="pm">+</span></summary><p>12+ today: ChatGPT, Claude, Gemini, DeepSeek, Grok, Perplexity, Microsoft Copilot, Mistral (Le Chat), Qwen, z.ai / GLM, Kimi and Duck.ai — with more added regularly.</p></details>
-      <details><summary>Is it free? <span class="pm">+</span></summary><p>Yes — exporting to Markdown and copying to your clipboard is free forever, with no account. An optional <strong>Pro</strong> plan — monthly, annual, or a one-time lifetime license — adds PDF and Word export, Notion and Obsidian sync, Google Drive backup and bulk export. You can also support development with a one-time tip.</p></details>
+      <details><summary>Is it free? <span class="pm">+</span></summary><p>Yes — exporting to Markdown, JSON and PDF is free, with no account. Free PDFs carry a light AI Chat Exporter watermark. An optional <strong>Pro</strong> plan is coming soon. It removes the watermark, lets you add your own logo and details, and adds Word export, Notion and Obsidian sync, Google Drive backup and bulk export.</p></details>
       <details><summary>Is my data private? <span class="pm">+</span></summary><p>Completely. Everything runs locally in your browser — there is no server, no account and no tracking, and we collect zero conversation data. The only network request is a small public config file that helps the exporter keep working when sites change; it contains none of your information.</p></details>
       <details><summary>Can I export only part of a conversation? <span class="pm">+</span></summary><p>Yes. Open "Select messages" in the popup and tick exactly the turns you want — or export the whole conversation in one click.</p></details>
       <details><summary>Does it capture the model's reasoning? <span class="pm">+</span></summary><p>When a platform exposes the model's "thinking", you can include it in your export with a single toggle — or leave it out. It's off by default.</p></details>
